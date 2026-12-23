@@ -139,7 +139,7 @@ Finally remove the worktree (`git worktree remove ../neoboard-templates-<slug>`)
 
 Same stages, shorter: edit the definition, `npm run generate:boards -- <slug>`, check, and – because the board changed visibly – re-capture the previews (stage 4) in the same pull request, otherwise the gallery shows the old board. Never edit `.nwb` files of generated templates directly; the validation would reject them. Older templates without a definition (migrated boards) are changed with a small one-off script that edits the JSON by element ID, keeps every other element byte-identical and is checked by `npm run validate`. Hand-built templates (stage 2b) are changed in their NeoBoard board, exported again, get their method frame again from the saved method JSON, and their previews re-captured.
 
-**Featured** („Empfohlen“, first three by date): set or remove `featured: true` in **every** language file of a template. The validator does not compare this field across languages, so a flag in only one file makes the two galleries differ. Check the result in the built site (`website/dist/de/vorlagen/index.html`, `website/dist/en/templates/index.html`).
+**Featured** („Empfohlen“, first three by date): set or remove `featured: true` in **every** language file of a template; the validator rejects a flag in only one file. Check the result in the built site (`website/dist/de/vorlagen/index.html`, `website/dist/en/templates/index.html`).
 
 ## Things that went wrong before
 
@@ -150,6 +150,6 @@ Same stages, shorter: edit the definition, `npm run generate:boards -- <slug>`, 
 - Pull requests in neoboard.io and neoboard-templates can depend on each other; say which one has to be merged first.
 - A pull request was merged while follow-up commits were still being pushed to its branch; they never reached `main` and needed a second pull request. Check the state before pushing.
 - `raw.githubusercontent.com/<org>/<repo>/<branch>/…` served the previous version of a file for minutes after a push. Fetch by commit SHA and compare hashes.
-- `featured: true` was set in only one language file, so the English gallery showed one template fewer.
+- `featured: true` was set in only one language file, so the English gallery showed one template fewer. The validator now compares `featured` across languages.
 - A hand-built board kept a typo („Whith whom?“) until someone read the screenshots closely. Read every text on the board before exporting.
 - A stray symlink `website/node_modules 2` (not covered by `.gitignore`) appeared in a worktree. Look at `git status` for such entries and remove them instead of committing them.
