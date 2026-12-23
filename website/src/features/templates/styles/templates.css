@@ -141,6 +141,7 @@
 .tg-related .nb-title{color:var(--text-heading);margin-bottom:28px}
 
 .tg-page-hero{background:var(--dark);padding:56px 0}
+.tg-page-hero .wrap{max-width:820px} /* same column as .tg-narrow */
 .tg-page-hero h1{color:var(--white);font-size:var(--fs-page-hero)}
 .tg-narrow{max-width:820px;margin:0 auto;padding:56px var(--wrap-pad) 96px}
 .tg-narrow .lead{font-size:var(--fs-lead);color:var(--text-muted);margin:0 0 36px}
