@@ -6,7 +6,7 @@
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--surface-page);color:var(--text-body);font-family:var(--font-body);line-height:var(--lh-body);-webkit-font-smoothing:antialiased}
+body{display:flex;flex-direction:column;min-height:100dvh;margin:0;background:var(--surface-page);color:var(--text-body);font-family:var(--font-body);line-height:var(--lh-body);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:var(--link);text-decoration:none;transition:color var(--dur-fast) var(--ease)}
 a:hover{color:var(--link-hover)}
@@ -90,4 +90,5 @@ a.nb-kicker:hover{color:var(--orange)}
 html{scroll-behavior:auto}
 *,*::before,*::after{animation:none!important;transition:none!important}
 }
+main{flex:1 0 auto}
 main:focus{outline:none}
