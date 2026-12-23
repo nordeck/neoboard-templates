@@ -83,7 +83,7 @@ const de = {
   skip: 'Zum Inhalt springen',
   home: 'NeoBoard – Startseite',
   langSwitch: 'Sprachauswahl',
-  footer: { developedBy: 'Entwickelt von', legalNotice: 'Impressum', contact: 'Kontakt', privacy: 'Datenschutzerklärung' },
+  footer: { nav: 'Fußzeile', developedBy: 'Entwickelt von', legalNotice: 'Impressum', contact: 'Kontakt', privacy: 'Datenschutzerklärung' },
 };
 
 export type Strings = typeof de;
@@ -165,7 +165,7 @@ const en: Strings = {
   skip: 'Skip to content',
   home: 'NeoBoard – Home',
   langSwitch: 'Language selection',
-  footer: { developedBy: 'Developed by', legalNotice: 'Legal notice', contact: 'Contact', privacy: 'Privacy policy' },
+  footer: { nav: 'Footer', developedBy: 'Developed by', legalNotice: 'Legal notice', contact: 'Contact', privacy: 'Privacy policy' },
 };
 
 export const STRINGS: Record<Lang, Strings> = { de, en };
