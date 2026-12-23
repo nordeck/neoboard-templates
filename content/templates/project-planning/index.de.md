@@ -19,7 +19,6 @@ authors:
   - name: "Nordeck IT + Consulting GmbH"
 license: CC0-1.0
 published: 2026-10-20
-# publish decision (metadata grid): optional, als Beispiel
 ---
 
 ## 💡 Beispiel: Projekt- und Zeitplanung im Einsatz
