@@ -44,8 +44,10 @@ const frames = d.files.length ? countFrames(slug, d.files[0].src) : 0;
 // Main preview plus optional gallery images; thumbnails switch between them.
 const views = [
   ...(d.preview ? [{ src: d.preview.src, alt: d.preview.alt }] : []),
-  ...d.gallery.map((g) => ({ src: g.src, alt: g.alt })),
+  ...d.gallery.map((g) => ({ src: g.src, alt: g.alt, caption: g.caption })),
 ];
+// "Image 2 of 2 · Christmas edition"; shown below the stage and used as the thumbnail label.
+const viewLabel = (i: number) => [s.image(i + 1, views.length), views[i].caption].filter(Boolean).join(' · ');
 
 const meta = [
   { label: s.duration, value: formatRange(d.duration, s.min) },
@@ -111,12 +113,12 @@ const alternates = {
         {
           views.length > 1 && (
             <>
-              <span class="tg-frame-label" aria-live="polite" data-frame-label data-template={s.frame(0, views.length)}>
-                {s.frame(1, views.length)}
+              <span class="tg-frame-label" aria-live="polite" data-frame-label>
+                {viewLabel(0)}
               </span>
               <div class="tg-thumbs">
                 {views.map((v, i) => (
-                  <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} aria-label={s.frame(i + 1, views.length)} data-frame-thumb={i}>
+                  <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} aria-label={viewLabel(i)} data-frame-thumb={i}>
                     <TemplatePreview src={v.src} alt="" label={String(i + 1)} iconSize={16} widths={[480]} sizes="160px" />
                   </button>
                 ))}
@@ -190,7 +192,7 @@ const alternates = {
 </BaseLayout>
 
 <script>
-  // Frame thumbnails switch the main preview.
+  // Image thumbnails switch the main preview; the label repeats the thumbnail's name.
   const root = document.querySelector<HTMLElement>('[data-frames]');
   const thumbs = [...(root?.querySelectorAll<HTMLButtonElement>('[data-frame-thumb]') ?? [])];
   const views = [...(root?.querySelectorAll<HTMLElement>('[data-frame-view]') ?? [])];
@@ -200,10 +202,7 @@ const alternates = {
       const index = Number(thumb.dataset.frameThumb);
       views.forEach((v, i) => (v.hidden = i !== index));
       thumbs.forEach((b, i) => b.setAttribute('aria-pressed', String(i === index)));
-      if (label?.dataset.template) {
-        // Template is "Frame 0 of N": replace the first number with the 1-based index.
-        label.textContent = label.dataset.template.replace(/\d+/, String(index + 1));
-      }
+      if (label) label.textContent = thumb.getAttribute('aria-label');
     });
   }
 </script>
