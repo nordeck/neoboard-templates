@@ -25,7 +25,7 @@ links:
   - label: "Original blog post"
     url: https://chrpaul.de/posts/2024-12-10-neoboard/
     type: source
-  - label: "Original blog post"
+  - label: "Original blog post (Christmas edition)"
     url: https://chrpaul.de/posts/2024-12-11-neoboard/
     type: source
 duration: { min: 10, max: 20 }
