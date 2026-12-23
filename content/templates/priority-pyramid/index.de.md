@@ -30,7 +30,7 @@ published: 2026-10-20
 
 ### 1. Wünsche sammeln (5–10 Min.)
 
-- **Aktion:** Jeder notiert Vorhaben und Wünsche auf Karten, gern auch Ergebnisse aus „Wo stehen wir?".
+- **Aktion:** Jeder notiert Vorhaben und Wünsche auf Karten, gern auch Ergebnisse aus „Wo stehen wir?“.
 
 ### 2. Einordnen (10 Min.)
 

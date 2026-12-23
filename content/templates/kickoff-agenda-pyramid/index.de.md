@@ -43,7 +43,7 @@ published: 2026-10-20
 
 ### 3. Wichtiges markieren (2 Min.)
 
-- **Aktion:** Setzen Sie den Pfeil „wichtig!" an den Punkt, der heute auf jeden Fall geklärt werden muss.
+- **Aktion:** Setzen Sie den Pfeil „wichtig!“ an den Punkt, der heute auf jeden Fall geklärt werden muss.
 
 ## 🛠️ Ihre Rolle als Moderator
 

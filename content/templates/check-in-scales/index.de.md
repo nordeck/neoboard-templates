@@ -2,7 +2,7 @@
 schemaVersion: 3
 lang: de
 title: "Check-in: Stimmungsskalen"
-description: "Schneller Einstieg: Teilnehmende verorten sich mit Punkten auf drei Aussagen von „gar nicht\" bis „sehr\"."
+description: "Schneller Einstieg: Teilnehmende verorten sich mit Punkten auf drei Aussagen von „gar nicht“ bis „sehr“."
 category: workshop
 tags: [check-in, warm-up, dot-voting]
 features:
