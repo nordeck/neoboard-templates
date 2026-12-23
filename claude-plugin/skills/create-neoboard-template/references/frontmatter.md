@@ -89,8 +89,8 @@ gallery:
 | `license` | `CC0-1.0` (default, required for new templates). `AGPL-3.0-or-later` exists only for `year-calendar`, whose author has not agreed to CC0 yet. |
 | `published` | `YYYY-MM-DD`; `updated` optional for later content changes. |
 | `draft` | `true` hides the template in production. |
-| `featured` | `true` shows it in "Empfohlen" (first three by date). Only when the person asks. Set it identically in **all** language files – the validator does not compare it across languages. |
+| `featured` | `true` shows it in "Empfohlen" (first three by date). Only when the person asks. Set it identically in **all** language files. |
 
-Language-neutral fields (`category`, `tags`, `duration`, `groupSize`, `authors`, `license`, `published`, `draft`) must be identical in all language files.
+Language-neutral fields (`category`, `tags`, `duration`, `groupSize`, `authors`, `license`, `published`, `draft`, `featured`) must be identical in all language files.
 
 YAML comments (`# preview: …`, `# draft reason: …`, `# note: …`) are ignored by schema and website and are a good place for open points.

@@ -19,7 +19,7 @@ const DEFAULT_LICENSE = 'CC0-1.0';
 const SCHEMA_VERSION = 3;
 const BOARD_VERSION = 'net.nordeck.whiteboard@v2';
 const SIZES = { master: [1920, 1080], tile: [1280, 720] };
-const NEUTRAL = ['category', 'tags', 'duration', 'groupSize', 'authors', 'license', 'published', 'draft'];
+const NEUTRAL = ['category', 'tags', 'duration', 'groupSize', 'authors', 'license', 'published', 'draft', 'featured'];
 const errors = [];
 const err = (where, msg) => errors.push(`${where}: ${msg}`);
 

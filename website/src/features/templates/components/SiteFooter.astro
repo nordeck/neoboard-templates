@@ -21,7 +21,7 @@ const f = t(lang).footer;
       <img src={assetHref('templates-assets/neoboard-logo-white.png')} alt="NeoBoard" width="113" height="26" />
       <span>{f.developedBy} <a href={external.company} target="_blank" rel="noopener noreferrer">Nordeck IT + Consulting GmbH</a></span>
     </div>
-    <nav class="footer-links" aria-label="Footer">
+    <nav class="footer-links" aria-label={f.nav}>
       <a href={external.legalNotice[lang]}>{f.legalNotice}</a>
       <a href={external.contact[lang]}>{f.contact}</a>
       <a href={external.privacy[lang]}>{f.privacy}</a>
