@@ -33,7 +33,7 @@ const Heading = headingLevel;
   data-category={category.id}
   data-title={d.title}
   data-published={d.published.toISOString().slice(0, 10)}
-  data-search={`${d.title} ${d.description} ${categoryLabel}`.toLowerCase()}
+  data-search={`${d.title} ${d.description} ${categoryLabel} ${d.tags.join(' ')}`.toLowerCase()}
 >
   <div class="pv">
     <TemplatePreview
