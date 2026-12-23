@@ -24,12 +24,15 @@ const categoryById = new Map(categories.map((c) => [c.id, c]));
 const all = await getTemplates(lang);
 const items = category ? all.filter((i) => i.entry.data.category.id === category.id) : all;
 const featured = category ? [] : all.filter((i) => i.entry.data.featured).slice(0, 3);
-const chips = categories.map((c) => ({
-  id: c.id,
-  label: c.data.label[lang],
-  icon: c.data.icon,
-  count: all.filter((i) => i.entry.data.category.id === c.id).length,
-}));
+// Categories without templates get no chip; their pages still exist and show an empty state.
+const chips = categories
+  .map((c) => ({
+    id: c.id,
+    label: c.data.label[lang],
+    icon: c.data.icon,
+    count: all.filter((i) => i.entry.data.category.id === c.id).length,
+  }))
+  .filter((c) => c.count > 0);
 
 const route = category ? ({ page: 'category', id: category.id } as const) : ({ page: 'gallery' } as const);
 const alternates = { de: routeHref('de', route), en: routeHref('en', route) };
