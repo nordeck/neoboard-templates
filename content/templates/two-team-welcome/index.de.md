@@ -35,7 +35,7 @@ published: 2026-10-20
 
 ### 2. Erwartungen sammeln (5–8 Min.)
 
-- **Aktion:** Jeder beantwortet die Leitfrage „Mit welchen Erwartungen seid Ihr heute hier?“ auf eigenen Karten und legt sie auf die Seite seines Teams.
+- **Aktion:** Jeder beantwortet die Leitfrage „Mit welchen Erwartungen seid ihr heute hier?“ auf eigenen Karten und legt sie auf die Seite seines Teams.
 - **Regel:** Eine Erwartung pro Karte.
 
 ### 3. Gemeinsames finden (5–10 Min.)
