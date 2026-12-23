@@ -21,8 +21,6 @@ authors:
   - name: "Nordeck IT + Consulting GmbH"
 license: CC0-1.0
 published: 2026-10-20
-# publish decision (metadata grid): ja
-# note (metadata grid): Deutsche Variante möglich (Zu erledigen / In Arbeit / Erledigt).
 ---
 
 ## 🚀 Kanban Board: How it works in 4 steps

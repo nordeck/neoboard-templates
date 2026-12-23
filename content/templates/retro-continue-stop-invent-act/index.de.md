@@ -24,8 +24,6 @@ authors:
 license: CC0-1.0
 published: 2026-10-20
 featured: true
-# publish decision (metadata grid): ja, als deutsche Datei der Retro
-# note (metadata grid): Gleiche Methode wie T05 (englisch) und Beispiel T24. ACT-Karten gehen weiter an T15.
 ---
 
 ## 🚀 Retrospektive: Der Ablauf in 5 Schritten

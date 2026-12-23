@@ -21,7 +21,6 @@ authors:
   - name: "Nordeck IT + Consulting GmbH"
 license: CC0-1.0
 published: 2026-10-20
-# publish decision (metadata grid): ja, nach Ersetzen der Lorem-ipsum-Texte
 ---
 
 ## 🚀 Project Timeline: How it works in 4 steps

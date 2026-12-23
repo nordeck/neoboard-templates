@@ -21,8 +21,6 @@ authors:
   - name: "Nordeck IT + Consulting GmbH"
 license: CC0-1.0
 published: 2026-10-20
-# publish decision (metadata grid): ja
-# note (metadata grid): Beispieljahre 1900–1940 ggf. neutralisieren.
 ---
 
 ## 🚀 Timeline: How it works in 4 steps

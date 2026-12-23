@@ -21,8 +21,6 @@ authors:
   - name: "Nordeck IT + Consulting GmbH"
 license: CC0-1.0
 published: 2026-10-20
-# publish decision (metadata grid): optional – als Vorlage „Arbeitsorte & -modi" nutzbar
-# note (metadata grid): Ursprünglich Showcase. Als Vorlage nutzbar, wenn Karten ergänzt werden.
 ---
 
 ## 🚀 Arbeitsorte & -modi: Der Ablauf in 3 Schritten
