@@ -85,6 +85,8 @@ a.nb-kicker:hover{color:var(--orange)}
 [data-theme="dark"] .nb-lang a[aria-current="true"]{background:var(--cream);color:var(--dark)}
 [data-theme="dark"] .nb-notice-legal{background:var(--surface-soft);color:var(--text-secondary)}
 [data-theme="dark"] .nb-kicker{color:var(--orange-light)}
+/* The dark card grid sits on a band of the same colour; a lighter surface keeps the cells readable as cards. */
+[data-theme="dark"] .nb-cards-dark>div,[data-theme="dark"] .nb-cards-dark>li{background:var(--surface-soft)}
 
 @media (prefers-reduced-motion:reduce){
 html{scroll-behavior:auto}
