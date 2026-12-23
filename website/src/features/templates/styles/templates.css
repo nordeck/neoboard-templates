@@ -126,9 +126,9 @@
 .tg-glance ul{margin:0 0 36px;padding:0 0 0 18px;display:grid;gap:9px;font-size:var(--fs-body);color:var(--text-secondary)}
 .tg-glance li::marker{color:var(--orange)}
 .tg-prose{line-height:var(--lh-legal);color:var(--text-body);font-size:var(--fs-body);border-top:1px solid var(--border-default);padding-top:28px}
-.tg-prose h2{color:var(--text-accent);font-size:var(--fs-h3-acc);margin:28px 0 12px}
+.tg-prose h2{color:var(--text-accent);font-size:var(--fs-h3-acc);line-height:1.3;margin:28px 0 12px}
 .tg-prose h2:first-child{margin-top:0}
-.tg-prose h3{font-size:18px;margin:22px 0 8px;color:var(--text-heading)}
+.tg-prose h3{font-size:18px;line-height:1.3;margin:22px 0 8px;color:var(--text-heading)}
 .tg-prose p{margin:0 0 14px}
 .tg-prose ol,.tg-prose ul{margin:0 0 14px;padding-left:22px}
 .tg-prose li{margin-bottom:6px}
