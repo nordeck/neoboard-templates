@@ -24,9 +24,9 @@
 .nb-tcard .cat{display:flex;align-items:center;gap:7px;font-family:var(--font-mono);font-size:var(--fs-mono);letter-spacing:var(--ls-mono);text-transform:uppercase;color:var(--text-kicker)}
 .nb-tcard h3{font-family:var(--font-display);font-weight:700;font-size:var(--fs-h4);line-height:1.25;margin:0;color:var(--text-heading);transition:color var(--dur-fast) var(--ease);text-wrap:pretty}
 .nb-tcard p{margin:0;font-size:var(--fs-card);line-height:1.5;color:var(--text-muted);display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.nb-tcard .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:auto;padding-top:6px;font-size:13px;color:var(--text-muted)}
+.nb-tcard .meta{display:flex;flex-wrap:wrap;align-items:center;gap:9px 16px;margin-top:auto;padding-top:6px;font-size:13px;color:var(--text-muted)}
 .nb-tcard .meta>span{display:inline-flex;align-items:center;gap:6px}
-.nb-lang-note{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:var(--radius-pill);background:var(--surface-soft);border:1px solid var(--border-default);color:var(--text-secondary)}
+.nb-lang-note{display:inline-flex;margin-block:-3px;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:var(--radius-pill);background:var(--surface-soft);border:1px solid var(--border-default);color:var(--text-secondary)}
 
 /* CategoryChips */
 .nb-chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -45,14 +45,14 @@
 .nb-search input:focus{outline:2px solid var(--focus-ring);outline-offset:1px}
 
 /* DownloadPanel */
-.nb-download{background:var(--surface-soft);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:26px;display:grid;gap:16px}
+.nb-download{background:var(--surface-soft);border:1px solid var(--border-subtle);border-radius:var(--radius-lg);padding:26px;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .nb-download>.nb-btn{justify-self:start}
 .nb-download .file-note{font-family:var(--font-mono);font-size:12px;letter-spacing:0.04em;color:var(--text-muted);margin:-6px 0 0;overflow-wrap:anywhere}
 .nb-download .rows{display:grid;border-top:1px solid var(--border-default)}
-.nb-download .row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid var(--border-default);color:var(--text-body);text-decoration:none}
+.nb-download .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding:14px 0;border-bottom:1px solid var(--border-default);color:var(--text-body);text-decoration:none}
 .nb-download .row:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
 .nb-download .row b{font-family:var(--font-display);font-size:17px;display:block;line-height:1.3}
-.nb-download .row code{font-family:var(--font-mono);font-size:12px;color:var(--text-muted);overflow-wrap:anywhere}
+.nb-download .row code{display:block;line-height:1.4;font-family:var(--font-mono);font-size:12px;color:var(--text-muted);overflow-wrap:anywhere}
 .nb-download .row .act{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:var(--fs-small);color:var(--link);white-space:nowrap;transition:color var(--dur-fast) var(--ease)}
 .nb-download .row:hover .act{color:var(--orange)}
 .nb-download .pick{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
@@ -126,9 +126,9 @@
 .tg-glance ul{margin:0 0 36px;padding:0 0 0 18px;display:grid;gap:9px;font-size:var(--fs-body);color:var(--text-secondary)}
 .tg-glance li::marker{color:var(--orange)}
 .tg-prose{line-height:var(--lh-legal);color:var(--text-body);font-size:var(--fs-body);border-top:1px solid var(--border-default);padding-top:28px}
-.tg-prose h2{color:var(--text-accent);font-size:var(--fs-h3-acc);margin:28px 0 12px}
+.tg-prose h2{color:var(--text-accent);font-size:var(--fs-h3-acc);line-height:1.3;margin:28px 0 12px}
 .tg-prose h2:first-child{margin-top:0}
-.tg-prose h3{font-size:18px;margin:22px 0 8px;color:var(--text-heading)}
+.tg-prose h3{font-size:18px;line-height:1.3;margin:22px 0 8px;color:var(--text-heading)}
 .tg-prose p{margin:0 0 14px}
 .tg-prose ol,.tg-prose ul{margin:0 0 14px;padding-left:22px}
 .tg-prose li{margin-bottom:6px}
@@ -141,6 +141,7 @@
 .tg-related .nb-title{color:var(--text-heading);margin-bottom:28px}
 
 .tg-page-hero{background:var(--dark);padding:56px 0}
+.tg-page-hero .wrap{max-width:820px} /* same column as .tg-narrow */
 .tg-page-hero h1{color:var(--white);font-size:var(--fs-page-hero)}
 .tg-narrow{max-width:820px;margin:0 auto;padding:56px var(--wrap-pad) 96px}
 .tg-narrow .lead{font-size:var(--fs-lead);color:var(--text-muted);margin:0 0 36px}
