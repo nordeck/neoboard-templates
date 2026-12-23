@@ -49,4 +49,4 @@ published: 2026-10-20
 
 - **Rahmengeber:** Machen Sie Ziel und Ende des Treffens klar.
 - **Erwartungsmanager:** Trennen Sie Muss und Kann sauber.
-- **Überleiter:** Leiten Sie zur Begrüßung der Teams über (nächster Rahmen).
+- **Überleiter:** Leiten Sie zur Begrüßung der Teams über (z. B. mit der Vorlage „Willkommen: Erwartungen zweier Teams“).
