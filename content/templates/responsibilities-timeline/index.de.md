@@ -11,7 +11,7 @@ features:
   - "Beispielkarten zeigen die Nutzung"
 preview:
   src: ./preview.de.png
-  alt: "Zeitachse von August bis Februar mit Aufgabenkarten und Namensschildern"
+  alt: "Zeitachse über sieben Monate (Monat 1 bis 7) mit Aufgabenkarten und Namensschildern"
 files:
   - src: ./responsibilities-timeline.de.nwb
     label: "Vorlage"
