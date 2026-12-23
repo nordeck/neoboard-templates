@@ -24,9 +24,9 @@
 .nb-tcard .cat{display:flex;align-items:center;gap:7px;font-family:var(--font-mono);font-size:var(--fs-mono);letter-spacing:var(--ls-mono);text-transform:uppercase;color:var(--text-kicker)}
 .nb-tcard h3{font-family:var(--font-display);font-weight:700;font-size:var(--fs-h4);line-height:1.25;margin:0;color:var(--text-heading);transition:color var(--dur-fast) var(--ease);text-wrap:pretty}
 .nb-tcard p{margin:0;font-size:var(--fs-card);line-height:1.5;color:var(--text-muted);display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.nb-tcard .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;margin-top:auto;padding-top:6px;font-size:13px;color:var(--text-muted)}
+.nb-tcard .meta{display:flex;flex-wrap:wrap;align-items:center;gap:9px 16px;margin-top:auto;padding-top:6px;font-size:13px;color:var(--text-muted)}
 .nb-tcard .meta>span{display:inline-flex;align-items:center;gap:6px}
-.nb-lang-note{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:var(--radius-pill);background:var(--surface-soft);border:1px solid var(--border-default);color:var(--text-secondary)}
+.nb-lang-note{display:inline-flex;margin-block:-3px;align-items:center;gap:6px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:var(--radius-pill);background:var(--surface-soft);border:1px solid var(--border-default);color:var(--text-secondary)}
 
 /* CategoryChips */
 .nb-chips{display:flex;flex-wrap:wrap;gap:8px}
