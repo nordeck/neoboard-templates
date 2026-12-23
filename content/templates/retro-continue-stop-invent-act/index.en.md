@@ -15,6 +15,8 @@ preview:
 files:
   - src: ./retro-continue-stop-invent-act.en.nwb
     label: "Template"
+  - src: ./retro-continue-stop-invent-act-example.en.nwb
+    label: "Filled-in example"
 duration: { min: 45, max: 90 }
 groupSize: { min: 3, max: 12 }
 authors:
