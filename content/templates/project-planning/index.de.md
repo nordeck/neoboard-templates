@@ -28,7 +28,7 @@ published: 2026-10-20
 
 ### 1. Links: Themenspeicher (Issues)
 
-Hier landen offene Fragen und Ideen, z. B. „Kanban or Scrum?„ oder „diverse test groups“.
+Hier landen offene Fragen und Ideen, z. B. „Kanban or Scrum?“ oder „diverse test groups“.
 
 ### 2. Rechts: Zeitachse (Timeline)
 
@@ -41,4 +41,4 @@ Zeigen, wer wofür zuständig ist. Karten wandern vom Themenspeicher auf die Zei
 ## 🛠️ Ihre Rolle als Moderator
 
 - **Übersetzer:** Erklären Sie anhand des Beispiels, wie aus losen Themen ein Plan wird.
-- **Ermutiger:** Starten Sie für Ihr eigenes Projekt mit der Vorlage „Project Timeline".
+- **Ermutiger:** Starten Sie für Ihr eigenes Projekt mit der Vorlage „Project Timeline“.

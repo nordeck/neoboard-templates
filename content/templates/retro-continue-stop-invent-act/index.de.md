@@ -52,7 +52,7 @@ featured: true
 ### 5. Umsetzen (15 Min.)
 
 - **Aktion:** Leiten Sie für die Top-Themen im Feld UMSETZEN konkrete Schritte ab: Was, wer, bis wann?
-- **Ziel:** 1–3 Maßnahmen. Diese Karten können Sie auf das Board „Verantwortlichkeiten / Timeline" mitnehmen.
+- **Ziel:** 1–3 Maßnahmen. Diese Karten können Sie auf das Board „Verantwortlichkeiten & Timeline“ mitnehmen.
 
 ## 🛠️ Ihre Rolle als Moderator
 

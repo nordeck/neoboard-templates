@@ -31,16 +31,16 @@ published: 2026-10-20
 
 ### 1. Platz nehmen (2 Min.)
 
-- **Aktion:** Ersetzen Sie „Team A„ und „Team B“ durch die echten Namen. Jedes Team nutzt die Kartenfarbe unter seinem Namen.
+- **Aktion:** Ersetzen Sie „Team A“ und „Team B“ durch die echten Namen. Jedes Team nutzt die Kartenfarbe unter seinem Namen.
 
 ### 2. Erwartungen sammeln (5–8 Min.)
 
-- **Aktion:** Jeder beantwortet die Leitfrage „Mit welchen Erwartungen seid Ihr heute hier?" auf eigenen Karten und legt sie auf die Seite seines Teams.
+- **Aktion:** Jeder beantwortet die Leitfrage „Mit welchen Erwartungen seid ihr heute hier?“ auf eigenen Karten und legt sie auf die Seite seines Teams.
 - **Regel:** Eine Erwartung pro Karte.
 
 ### 3. Gemeinsames finden (5–10 Min.)
 
-- **Aktion:** Beide Teams stellen ihre Karten kurz vor. Gemeinsame Themen wandern in die Mitte, z. B. „Vernetzung auf welchen Ebenen?„ oder „Next steps finden“.
+- **Aktion:** Beide Teams stellen ihre Karten kurz vor. Gemeinsame Themen wandern in die Mitte, z. B. „Vernetzung auf welchen Ebenen?“ oder „Next steps finden“.
 - **Ziel:** Eine geteilte Liste der Themen für das Treffen.
 
 ## 🛠️ Ihre Rolle als Moderator

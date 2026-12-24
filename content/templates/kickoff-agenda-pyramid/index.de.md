@@ -43,10 +43,10 @@ published: 2026-10-20
 
 ### 3. Wichtiges markieren (2 Min.)
 
-- **Aktion:** Setzen Sie den Pfeil „wichtig!" an den Punkt, der heute auf jeden Fall geklärt werden muss.
+- **Aktion:** Setzen Sie den Pfeil „wichtig!“ an den Punkt, der heute auf jeden Fall geklärt werden muss.
 
 ## 🛠️ Ihre Rolle als Moderator
 
 - **Rahmengeber:** Machen Sie Ziel und Ende des Treffens klar.
 - **Erwartungsmanager:** Trennen Sie Muss und Kann sauber.
-- **Überleiter:** Leiten Sie zur Begrüßung der Teams über (nächster Rahmen).
+- **Überleiter:** Leiten Sie zur Begrüßung der Teams über (z. B. mit der Vorlage „Willkommen: Erwartungen zweier Teams“).

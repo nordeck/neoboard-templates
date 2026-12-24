@@ -49,7 +49,7 @@ published: 2026-10-20
 
 ### 4. Überleiten (5 Min.)
 
-- **Aktion:** Markieren Sie die Karten, die in die Priorisierung gehen (nächster Rahmen).
+- **Aktion:** Markieren Sie die Karten, die in die Priorisierung gehen (z. B. mit der Vorlage „Prioritäten-Pyramide“).
 
 ## 🛠️ Ihre Rolle als Moderator
 
